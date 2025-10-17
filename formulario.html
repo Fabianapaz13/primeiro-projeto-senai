@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<title>Imagem de Fundo</title>
+<style>
+body {
+    
+  /* Define a imagem de fundo e sua posição */
+  background-image: url('img/fast\ food.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100vw 100vh;
+  display: flex;
+  justify-content: center ;
+  align-items: center ;
+  height: 100vh;
+  /* Substitua 'caminho/da/imagem.jpg' pelo caminho real da sua imagem */
+}
+</style>
+</head>
+<body>
+
+    <form action="" method="post" style="border: 1px solid black; width: 250px; font-size: 100%; font-family: Arial, Helvetica, sans-serif; background-color: rgb(230, 190, 116); border-radius: 5%; 
+    width: 400px;">
+        <br>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+        <br>
+        <br>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com">
+        <br>
+        <br>
+        <label for="endereço">Endereço</label>
+        <input type="enderço" id="endereço" placeholder="seu.endereço">
+        <br>
+        <br>
+        <label for="endereço">Pedido</label>
+        <input type="enderço" id="endereço" placeholder="Faça seu pedido">
+        <br>
+        <br>
+        <label for="forma de pagamento">Forma de pagamento</label>
+        <select name="opcoes" id="opcoes">
+            <option value="">Selecione</option>
+            <option value="opcao1">Cartão </option>
+            <option value="opcao2">Dinheiro</option>
+        </select>
+        <br>
+        <br>
+        <div style="text-align: center;">
+            <button type="submit" >Enviar</button>
+        </div>
+    </form>
+
+</body>
+
+</html>

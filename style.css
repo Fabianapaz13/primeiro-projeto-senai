@@ -1,0 +1,75 @@
+.inicio {
+
+    display: flex;
+    background-color: rgb(236, 189, 100);
+    justify-content: space-around;
+    align-items: center;
+
+
+
+}
+
+header a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(190, 48, 23);
+
+}
+
+
+.img {
+
+    width: 150px;
+}
+
+.menu {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 10px;
+    gap: 20px;
+
+
+    
+}
+
+.navbar {
+
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    align-items: center;
+
+
+}
+
+.header{
+    gap: 20px;
+    
+}
+.carrossel {
+    
+    /* width: 900px;
+    align-items: center; */
+}
+
+.promo{
+    width: 200px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    
+    
+}
+
+.promocao{
+
+    align-items: center;
+}
+
+.promo1{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
